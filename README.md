@@ -13,17 +13,16 @@ and machine learning with scikit-learn (KNN & Naive Bayes).
 
 ## Files
 
-| File | Task |
-|---|---|
-| `task2_syntax_pep8.py` | Task 2: Python Syntax, Zen of Python & PEP 8 |
-| `task3_data_types.py` | Task 3: Python Data Types |
-| `task4_control_structures.py` | Task 4: Control Structures - Selection & Looping |
-| `task5_functions.py` | Task 5: Functions in Python |
-| `task6_oop.py` | Task 6: Object-Oriented Python |
-| `task7_numpy_pandas_matplotlib.py` | Task 7: Scientific Modules - NumPy, Pandas & Matplotlib |
-| `task8_net_salary_calculator.py` | Task 8: Net Salary Calculator Program |
-| `task9_disease_diagnosis.py` | Task 9: Disease Diagnosis Program |
-| `task10_ml_knn_naive_bayes.py` | Task 10: Machine Learning with Scikit-Learn (KNN & Naive Bayes) |
+
+ `task2_syntax_pep8.py` -Python Syntax, Zen of Python & PEP 8 
+ `task3_data_types.py`  Python Data Types 
+ `task4_control_structures.py` -  Control Structures - Selection & Looping 
+ `task5_functions.py`  Functions in Python 
+ `task6_oop.py`  Object-Oriented Python 
+ `task7_numpy_pandas_matplotlib.py` - Scientific Modules - NumPy, Pandas & Matplotlib 
+ `task8_net_salary_calculator.py` - Net Salary Calculator Program 
+ `task9_disease_diagnosis.py` - Disease Diagnosis Program 
+`task10_ml_knn_naive_bayes.py` - Machine Learning with Scikit-Learn (KNN & Naive Bayes) 
 
 ## Requirements
 
